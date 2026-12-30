@@ -1,10 +1,10 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
+ "versionCode": 8,
+ "versionName": "1.7",
  "signal_date": "2026-12-30",
  "apk_url": "",
- "apk_b64_url": "https://raw.githubusercontent.com/ydk2236314768-hub/Aug-Dk-A-project/main/agu-quant-v1.6.apk.b64",
+ "apk_b64_url": "https://raw.githubusercontent.com/ydk2236314768-hub/Aug-Dk-A-project/main/agu-quant-v1.7.apk.b64",
  "page_url": "",
- "apk_sha256": "a567dca5ffdab8844344f2a58c39405bb7b9ccbe104d27039676359c5becc74c",
+ "apk_sha256": "6cd1e3de9d9227559dd54341420ee11eb8f7b0d54ea392b67250ee67d86cfc38",
  "notes": "自动更新端点切到 GitHub 公开仓库，长期稳定"
 }
