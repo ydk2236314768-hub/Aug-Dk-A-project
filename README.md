@@ -2,4 +2,4 @@
 
 本仓库仅存放 APK 安装包（base64 文本，App 内解码）与 version.json 版本信息，供 App 自动更新检查。无源码、无数据。
 
-当前版本：v1.19（versionCode 20）
+当前版本：v1.20（versionCode 21）
