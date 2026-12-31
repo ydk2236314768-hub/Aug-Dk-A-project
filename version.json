@@ -1,10 +1,10 @@
 {
- "versionCode": 19,
- "versionName": "1.18",
+ "versionCode": 20,
+ "versionName": "1.19",
  "signal_date": "2026-12-30",
  "apk_url": "",
- "apk_b64_url": "https://raw.githubusercontent.com/ydk2236314768-hub/Aug-Dk-A-project/main/agu-quant-v1.18.apk.b64",
+ "apk_b64_url": "https://raw.githubusercontent.com/ydk2236314768-hub/Aug-Dk-A-project/main/agu-quant-v1.19.apk.b64",
  "page_url": "",
- "apk_sha256": "515c2cb212511f65b3d04487f992cbd5840cdd68886f2d86a2fcff57047f96a7",
+ "apk_sha256": "f40d0aec2e3f1417c6aa81e0a931a6165a4f5028d7ef6f9df31a4c388337e636",
  "notes": "热门21-50扩围影子+四项影子因子只记录不投票, 二级详情展示, 资格仍前20"
 }
